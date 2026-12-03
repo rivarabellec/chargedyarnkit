@@ -27,16 +27,35 @@ void small_factorial() {
     (void)result;
 }
 
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
 extern "C" int still_meadow();
-extern "C" void mellow_vale();
-extern "C" void bright_beacon();
+extern "C" void swift_crescent();
+extern "C" void sable_fjord();
+extern "C" void bright_grove();
+extern "C" void ivory_maple();
 
 int main() {
     absolute_diff();
     count_multiples();
     triangular_number();
     small_factorial();
-    mellow_vale();
-    bright_beacon();
+    binomial_small();
+    half_value();
+    swift_crescent();
+    sable_fjord();
+    bright_grove();
+    ivory_maple();
     return still_meadow();
 }
